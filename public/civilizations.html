@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Civilizations - Galactic Chronicles</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🌌</span>
+                    <h1>Galactic Chronicles</h1>
+                </div>
+                <button class="mobile-menu-btn">☰</button>
+                <nav>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/timeline">Timeline</a></li>
+                        <li><a href="/eras">Cosmic Eras</a></li>
+                        <li><a href="/civilizations">Civilizations</a></li>
+                        <li><a href="/resources">Resources</a></li>
+                        <li><a href="/about">About</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-content">
+        <div class="container">
+            <h2 class="section-title">Cosmic Civilizations</h2>
+            <div class="page-intro">
+                <p>Discover the diverse races and civilizations that have shaped galactic history across multiple dimensions and star systems.</p>
+            </div>
+            
+            <div class="civilizations-grid">
+                <div class="civilization-card" data-civilization="eieyani">
+                    <div class="card-image">
+                        <img src="/images/civilizations/eieyani.jpg" alt="Eieyani">
+                    </div>
+                    <div class="card-content">
+                        <h3>Eieyani</h3>
+                        <p>Master race of the Khundaray Primal Sound Fields, seeders of the original life wave.</p>
+                        <a href="#" class="card-link">Learn More</a>
+                    </div>
+                </div>
+                <div class="civilization-card" data-civilization="breneau">
+                    <div class="card-image">
+                        <img src="/images/civilizations/breneau.jpg" alt="Breneau">
+                    </div>
+                    <div class="card-content">
+                        <h3>Breneau</h3>
+                        <p>Ancient founder races in Density 5, creators of the Emerald Covenant.</p>
+                        <a href="#" class="card-link">Learn More</a>
+                    </div>
+                </div>
+                <div class="civilization-card" data-civilization="lyran-elohim">
+                    <div class="card-image">
+                        <img src="/images/civilizations/lyran-elohim.jpg" alt="Lyran-Elohim">
+                    </div>
+                    <div class="card-content">
+                        <h3>Lyran-Elohim</h3>
+                        <p>Powerful beings from the Lyra constellation, involved in the Angelic Wars.</p>
+                        <a href="#" class="card-link">Learn More</a>
+                    </div>
+                </div>
+                <div class="civilization-card" data-civilization="anunnaki">
+                    <div class="card-image">
+                        <img src="/images/civilizations/anunnaki.jpg" alt="Anunnaki">
+                    </div>
+                    <div class="card-content">
+                        <h3>Anunnaki</h3>
+                        <p>Created by Annu-Elohim Fallen Angelics, involved in human genetic manipulation.</p>
+                        <a href="#" class="card-link">Learn More</a>
+                    </div>
+                </div>
+                <div class="civilization-card" data-civilization="oraphim">
+                    <div class="card-image">
+                        <img src="/images/civilizations/oraphim.jpg" alt="Oraphim">
+                    </div>
+                    <div class="card-content">
+                        <h3>Oraphim</h3>
+                        <p>Angelic Human race created 568 MYA, seeded in Densities 2-4.</p>
+                        <a href="#" class="card-link">Learn More</a>
+                    </div>
+                </div>
+                <div class="civilization-card" data-civilization="aquari">
+                    <div class="card-image">
+                        <img src="/images/civilizations/aquari.jpg" alt="Aquari">
+                    </div>
+                    <div class="card-content">
+                        <h3>Aquari</h3>
+                        <p>Guardian races from the Aquareion Matrix, part of the KRYSTHL River Host.</p>
+                        <a href="#" class="card-link">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Detail Modal -->
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title" id="modalTitle">Title</h2>
+            <img id="modalImage" src="" alt="" class="modal-image">
+            <div class="modal-description" id="modalDescription">
+                Description will appear here
+            </div>
+            <div class="modal-details" id="modalDetails">
+                Additional details will appear here
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Galactic Chronicles</h3>
+                    <p>Exploring the true history of our galaxy and humanity's place within the cosmic order.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/timeline">Timeline</a></li>
+                        <li><a href="/eras">Cosmic Eras</a></li>
+                        <li><a href="/civilizations">Civilizations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="/resources">Research Materials</a></li>
+                        <li><a href="https://en.wikipedia.org/wiki/Galaxy" target="_blank">Galactic Encyclopedia</a></li>
+                        <li><a href="https://www.nasa.gov" target="_blank">Space Research</a></li>
+                        <li><a href="/about">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Galactic Chronicles. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Civilizations data for the modal
+        const civilizationsData = {
+            "eieyani": {
+                title: "Eieyani Civilization",
+                image: "/images/civilizations/eieyani.jpg",
+                description: "The Eieyani are considered one of the most ancient and spiritually advanced civilizations in our galaxy. According to esoteric teachings, they originated in the Khundaray Primal Sound Fields and were responsible for seeding the original life wave into our matrix approximately 950 billion years ago.",
+                details: `
+                    <h4>Key Characteristics:</h4>
+                    <ul>
+                        <li>Masters of sound frequency and vibrational technologies</li>
+                        <li>Capable of interdimensional travel and consciousness projection</li>
+                        <li>Guardians of the original genetic templates for many cosmic races</li>
+                        <li>Primary architects of the Emerald Covenant peace treaty</li>
+                    </ul>
+                    <h4>Historical Significance:</h4>
+                    <p>The Eieyani played a crucial role in establishing the foundational structures of our galactic matrix and were instrumental in creating the conditions for the evolution of consciousness across multiple dimensions.</p>
+                `
+            },
+            "breneau": {
+                title: "Breneau Races",
+                image: "/images/civilizations/breneau.jpg",
+                description: "The Breneau are ancient founder races existing in Density 5 and higher dimensions. They are considered among the original architects of our cosmic matrix and were instrumental in establishing the Emerald Covenant as a universal peace treaty.",
+                details: `
+                    <h4>Key Characteristics:</h4>
+                    <ul>
+                        <li>Exist primarily in higher dimensional frequencies (Density 5+)</li>
+                        <li>Masters of cosmic law and interdimensional physics</li>
+                        <li>Guardians of the KRYSTIC consciousness templates</li>
+                        <li>Architects of major cosmic infrastructure including star gates</li>
+                    </ul>
+                    <h4>Cosmic Role:</h4>
+                    <p>The Breneau serve as administrators and guardians of the cosmic order, ensuring the proper evolution of consciousness according to universal laws. They intervened multiple times throughout galactic history to prevent complete matrix collapse.</p>
+                `
+            },
+            "lyran-elohim": {
+                title: "Lyran-Elohim Civilizations",
+                image: "/images/civilizations/lyran-elohim.jpg",
+                description: "The Lyran-Elohim civilizations originated in the Lyra constellation and were among the most powerful and technologically advanced beings in our galactic sector. Their history is marked by both great achievements and catastrophic conflicts known as the Angelic Wars.",
+                details: `
+                    <h4>Key Characteristics:</h4>
+                    <ul>
+                        <li>Masters of advanced energy manipulation technologies</li>
+                        <li>Architects of massive cosmic structures and planetary systems</li>
+                        <li>Pioneers in genetic engineering and consciousness transfer</li>
+                        <li>Divided into multiple factions with different agendas</li>
+                    </ul>
+                    <h4>Historical Impact:</h4>
+                    <p>The Lyran-Elohim wars resulted in the destruction of entire star systems and the fall of the original Lyran matrix. Their conflicts created ripple effects that influenced galactic history for billions of years and led to the creation of many hybrid races including humans.</p>
+                `
+            },
+            "anunnaki": {
+                title: "Anunnaki Races",
+                image: "/images/civilizations/anunnaki.jpg",
+                description: "The Anunnaki are a complex group of extraterrestrial beings with a controversial history of interaction with Earth and humanity. According to various ancient texts and modern channelings, they played a significant role in human genetic development and early civilization.",
+                details: `
+                    <h4>Key Characteristics:</h4>
+                    <ul>
+                        <li>Advanced genetic engineers and biologists</li>
+                        <li>Masters of planetary resource management</li>
+                        <li>Divided into multiple factions with different agendas for humanity</li>
+                        <li>Possess advanced spacecraft and interdimensional travel capabilities</li>
+                    </ul>
+                    <h4>Human Interaction:</h4>
+                    <p>According to Sumerian texts and modern esoteric teachings, the Anunnaki genetically engineered early humans to serve as workers in their gold mining operations on Earth. This intervention allegedly accelerated human evolution but also created karmic entanglements that continue to affect humanity today.</p>
+                `
+            },
+            "oraphim": {
+                title: "Oraphim Angelic Humans",
+                image: "/images/civilizations/oraphim.jpg",
+                description: "The Oraphim are a specialized genetic line of Angelic Humans created approximately 568 million years ago as part of a cosmic experiment in bridging higher dimensional consciousness with physical form. They represent one of the purest expressions of the original human divine blueprint.",
+                details: `
+                    <h4>Key Characteristics:</h4>
+                    <ul>
+                        <li>Carriers of the original 12-strand DNA template</li>
+                        <li>Natural ability to access higher dimensional awareness</li>
+                        <li>Inherent connection to the Emerald Covenant teachings</li>
+                        <li>Capable of conscious interdimensional travel</li>
+                    </ul>
+                    <h4>Cosmic Purpose:</h4>
+                    <p>The Oraphim were designed to serve as guardians of the planetary star gates and to maintain the frequency integrity of Earth's morphogenetic field. Throughout history, they have incarnated as teachers, healers, and spiritual leaders to assist humanity's evolution.</p>
+                `
+            },
+            "aquari": {
+                title: "Aquari Races",
+                image: "/images/civilizations/aquari.jpg",
+                description: "The Aquari are benevolent guardian races from the Aquareion Matrix who joined the KRYSTHL River Host cooperative to assist in stabilizing our galactic matrix. They specialize in water-based consciousness technologies and frequency healing modalities.",
+                details: `
+                    <h4>Key Characteristics:</h4>
+                    <ul>
+                        <li>Masters of hydrosonic frequency technologies</li>
+                        <li>Guardians of the planetary water systems and consciousness grids</li>
+                        <li>Specialists in DNA activation and morphogenetic field repair</li>
+                        <li>Primary members of the Tri-Matrix KRYSTHL River Host</li>
+                    </ul>
+                    <h4>Current Mission:</h4>
+                    <p>The Aquari are actively working to support Earth's ascension process by stabilizing the planetary grids and assisting in the activation of humanity's dormant DNA codes. They represent one of the most actively engaged benevolent extraterrestrial groups in current Earth affairs.</p>
+                `
+            }
+        };
+
+        // Function to show detail modal
+        function showDetailModal(type, id) {
+            const modal = document.getElementById('detailModal');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalImage = document.getElementById('modalImage');
+            const modalDescription = document.getElementById('modalDescription');
+            const modalDetails = document.getElementById('modalDetails');
+            
+            let data;
+            if (type === 'civilization') {
+                data = civilizationsData[id];
+            }
+            
+            if (data) {
+                modalTitle.textContent = data.title;
+                modalImage.src = data.image;
+                modalImage.alt = data.title;
+                modalDescription.innerHTML = data.description;
+                modalDetails.innerHTML = data.details;
+                modal.style.display = 'block';
+            }
+        }
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set up civilization card clicks
+            document.querySelectorAll('.civilization-card').forEach(card => {
+                card.addEventListener('click', function() {
+                    const civilizationId = this.getAttribute('data-civilization');
+                    showDetailModal('civilization', civilizationId);
+                });
+            });
+            
+            // Set up modal close button
+            document.querySelector('.close-modal').addEventListener('click', function() {
+                document.getElementById('detailModal').style.display = 'none';
+            });
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', function(event) {
+                const modal = document.getElementById('detailModal');
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+            
+            // Mobile menu toggle
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const nav = document.querySelector('nav');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                nav.style.display = nav.style.display === 'block' ? 'none' : 'block';
+            });
+            
+            // Adjust nav display on window resize
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768) {
+                    nav.style.display = 'block';
+                } else {
+                    nav.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

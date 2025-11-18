@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galactic Chronicles: The True History of Our Universe</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🌌</span>
+                    <h1>Galactic Chronicles</h1>
+                </div>
+                <button class="mobile-menu-btn">☰</button>
+                <nav>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/timeline">Timeline</a></li>
+                        <li><a href="/eras">Cosmic Eras</a></li>
+                        <li><a href="/civilizations">Civilizations</a></li>
+                        <li><a href="/resources">Resources</a></li>
+                        <li><a href="/about">About</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>The True History of Our Galaxy and Human Race</h2>
+            <p>Explore the hidden chronology of cosmic events, ancient civilizations, and humanity's true origins across billions of years of galactic history.</p>
+            <a href="/timeline" class="cta-button">Explore the Timeline</a>
+        </div>
+    </section>
+
+    <!-- Timeline Preview Section -->
+    <section class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Key Events in Galactic History</h2>
+            
+            <div class="era-filter">
+                <button class="era-btn active" data-era="all">All Eras</button>
+                <button class="era-btn" data-era="bya">Billion Years Ago</button>
+                <button class="era-btn" data-era="mya">Million Years Ago</button>
+                <button class="era-btn" data-era="recent">Recent History</button>
+            </div>
+            
+            <div class="timeline">
+                <!-- Timeline items will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Cosmic Civilizations & Events</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-event="emerald-covenant">
+                    <img src="/images/events/emerald-covenant.jpg" alt="Emerald Covenant" class="gallery-img">
+                    <div class="gallery-caption">The Emerald Covenant - 950 BYA</div>
+                </div>
+                <div class="gallery-item" data-event="fall-of-lyra">
+                    <img src="/images/events/fall-of-lyra.jpg" alt="Fall of Lyra" class="gallery-img">
+                    <div class="gallery-caption">Fall of Lyra - 250 BYA</div>
+                </div>
+                <div class="gallery-item" data-event="tara-explosion">
+                    <img src="/images/events/tara-explosion.jpg" alt="Tara Explosion" class="gallery-img">
+                    <div class="gallery-caption">Tara Explosion - 550 MYA</div>
+                </div>
+                <div class="gallery-item" data-event="atlantis">
+                    <img src="/images/events/atlantis.jpg" alt="Atlantis" class="gallery-img">
+                    <div class="gallery-caption">Fall of Atlantis - 9558 BC</div>
+                </div>
+                <div class="gallery-item" data-event="eieyani">
+                    <img src="/images/events/eieyani-massacre.jpg" alt="Eieyani" class="gallery-img">
+                    <div class="gallery-caption">Eieyani Massacre - 22,326 BC</div>
+                </div>
+                <div class="gallery-item" data-event="modern-era">
+                    <img src="/images/events/modern-era.jpg" alt="Modern Era" class="gallery-img">
+                    <div class="gallery-caption">Contemporary Events - 2000 AD+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources-section">
+        <div class="container">
+            <h2 class="section-title">Research Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">📚</div>
+                    <h3>Voyagers Books</h3>
+                    <p>Detailed accounts of galactic history and human origins</p>
+                    <a href="/resources" class="resource-link">Explore</a>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🗺️</div>
+                    <h3>Star Maps</h3>
+                    <p>Interstellar geography and gate systems</p>
+                    <a href="/resources" class="resource-link">View Maps</a>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🔍</div>
+                    <h3>Research Database</h3>
+                    <p>Comprehensive archive of historical events</p>
+                    <a href="/resources" class="resource-link">Search Database</a>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🎥</div>
+                    <h3>Video Archive</h3>
+                    <p>Recorded workshops and presentations</p>
+                    <a href="/resources" class="resource-link">Watch Videos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detail Modal -->
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title" id="modalTitle">Title</h2>
+            <img id="modalImage" src="" alt="" class="modal-image">
+            <div class="modal-description" id="modalDescription">
+                Description will appear here
+            </div>
+            <div class="modal-details" id="modalDetails">
+                Additional details will appear here
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Galactic Chronicles</h3>
+                    <p>Exploring the true history of our galaxy and humanity's place within the cosmic order.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/timeline">Timeline</a></li>
+                        <li><a href="/eras">Cosmic Eras</a></li>
+                        <li><a href="/civilizations">Civilizations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="/resources">Research Materials</a></li>
+                        <li><a href="https://en.wikipedia.org/wiki/Galaxy" target="_blank">Galactic Encyclopedia</a></li>
+                        <li><a href="https://www.nasa.gov" target="_blank">Space Research</a></li>
+                        <li><a href="/about">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Galactic Chronicles. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
